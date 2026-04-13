@@ -1,0 +1,15 @@
+# 환경변수
+backend/.env
+frontend/.env.local
+
+# Python 가상환경
+backend/venv/
+
+# Node modules
+frontend/node_modules/
+frontend/.next/
+
+# 기타
+__pycache__/
+*.pyc
+.DS_Store
